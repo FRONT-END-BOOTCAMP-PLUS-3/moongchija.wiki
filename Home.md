@@ -68,7 +68,7 @@
     
     `상수` 는 스네이크 케이스를 활용해 대문자와 _ 를 사용해 선언합니다.
     
-    ```jsx
+    ```
     const THIS_IS_CONSTANT = 'string';
     ```
     
@@ -78,7 +78,7 @@
     
     const 화살표 함수 사용
     
-    ```jsx
+    ```
     const Home = () => {
     	return <div>Home Page</div>
     }
@@ -88,7 +88,7 @@
     
     `props` 로 전달되는 핸들러 함수는 on 으로 시작합니다.
     
-    ```jsx
+    ```
     interface Props {
       onClick: (event) => void;
     }
@@ -100,7 +100,7 @@
     
     컴포넌트 내부에서 직접 정의하는 이벤트 핸들러 함수는 `handle` 로 시작합니다.
     
-    ```jsx
+    ```
     const Component = (props) => {
       const handleClick = (event) => console.log(event);
     
