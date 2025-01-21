@@ -37,18 +37,18 @@
     
     직관적으로 의미를 파악할 수 있도록 가급적이면 약어를 사용하지 않습니다.
     
-    ```jsx
+    ```
     // bad
     const cArchitecture
     
     // good
-    const cleanArchitecture 
+    const cleanArchitecture
     
     ```
     
     변수명은 카멜케이스
     
-    ```jsx
+    ```
     const menuPrice = 1000; ?
     ```
     
