@@ -33,19 +33,104 @@
 </ul>
 <br>
 
-### 📌 마크업 컨벤션
-<ul>
-<li>Mark-up 네이밍 및 id는 <strong>Kebab-case</strong>방식을 사용합니다</li>
-</ul>
-<br>
-
-### 📌 CSS 컨벤션
-<ul>
-<li>CSS 네이밍은 <strong>logo-title-mobile</strong>의미-의미-뷰 포트 방식을 사용합니다</li>
-<li>CSS 클래스 표기법은 <strong>Kebab-case</strong>방식을 사용합니다</li>
-</ul>
-<br>
-<br>
+### 네이밍 컨벤션
+    
+    직관적으로 의미를 파악할 수 있도록 가급적이면 약어를 사용하지 않습니다.
+    
+    ```jsx
+    // bad
+    const cArchitecture
+    
+    // good
+    const cleanArchitecture 
+    
+    ```
+    
+    변수명은 카멜케이스
+    
+    ```jsx
+    const menuPrice = 1000; ?
+    ```
+    
+    폴더명는 소문자 파일명은 함수명이랑 동일(파스칼 케이스) - AppRouter 방식은 폴더명으로 url이 결정되니 소문자로 >> login/page.tsx         폴더명 + Page     
+    
+    apponitment-detail/page.tsx >> const AppointmentDetailPage
+    
+    고용 component들은 components 폴더 안에 page안에 component는 myPage → mypage관련 component
+    
+    `폴더명`
+    
+    - ex) components, domain/entities
+    
+    `파일명`
+    
+    - components/Button.tsx, domain/entities → User.ts
+    
+    `상수` 는 스네이크 케이스를 활용해 대문자와 _ 를 사용해 선언합니다.
+    
+    ```jsx
+    const THIS_IS_CONSTANT = 'string';
+    ```
+    
+### React and Typescript
+    
+    `함수` 
+    
+    const 화살표 함수 사용
+    
+    ```jsx
+    const Home = () => {
+    	return <div>Home Page</div>
+    }
+    
+    export default Home;
+    ```
+    
+    `props` 로 전달되는 핸들러 함수는 on 으로 시작합니다.
+    
+    ```jsx
+    interface Props {
+      onClick: (event) => void;
+    }
+    
+    const Component = (onClick: Props) => {
+      return <></>;
+    }
+    ```
+    
+    컴포넌트 내부에서 직접 정의하는 이벤트 핸들러 함수는 `handle` 로 시작합니다.
+    
+    ```jsx
+    const Component = (props) => {
+      const handleClick = (event) => console.log(event);
+    
+      return <></>;
+    }
+    ```
+    
+    `children` 을 `props` 로 포함 할 경우 `React.ReactNode` 로 타이핑 합니다.
+    
+    ```tsx
+    type Props = {
+      children: React.ReactNode;
+    }
+    
+    const Component = (props: Props) => {
+      return <div>{props.children}</div>;
+    }
+    ```
+    
+    정말 타입이 난해하지 않는 경우를 제외하고는 `any` 를 사용하지 않습니다.
+    
+### Function
+    - 함수가 어떤 기능을 하는 함수인지 함수명을 보고 알 수 있도록 선언합니다.
+    - Typescript 를 활용해 리턴 타입과 매개 변수를 정확하게 타이핑 해줍니다.
+    - 이벤트를 핸들링 하는 함수는 handle 접두사를 이용합니다.
+    - 함수는 const 화살표 함수 사용
+### 변수 선언 키워드
+    - var 키워드를 사용하지 않고 const 와 let 을 사용하여 변수를 선언합니다.
+### 전역변수
+    - 네임스페이스를 사용하여 전역변수를 최소화하며 암묵적인 전역변수는 절대로 사용하지 않습니다.
 
 # 📆 데일리 스크럼
 MoongChiJa 프로젝트는 2025년 1월 16일 ~ 2025년 2월 13일까지의 기간 동안 진행되었습니다.
