@@ -126,6 +126,11 @@ const Component = ({ children }: Props) => {
   - 타입이 매우 복잡한 경우를 제외하고 any 타입을 사용하지 않습니다.
   - unknown 사용 시 조건문 사용
 
+- **CSS 네이밍**
+  - container > wraper > box 
+  - 카멜케이스
+
+
 # 📆 데일리 스크럼
 MoongChiJa 프로젝트는 2025년 1월 16일 ~ 2025년 2월 13일까지의 기간 동안 진행되었습니다.
 
