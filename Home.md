@@ -25,7 +25,7 @@
 <ul>
 <li><code>feat</code> : 새로운 기능 추가</li>
 <li><code>fix</code> : 버그 수정</li>
-<li><code>style</code> : 코드 스타일 변경 (코드 포매팅, 세미콜론 누락 등) 기능 수정이 없는 경우</li>
+<li><code>style</code> : 컴포넌트 생성 및 스타일 변경</li>
 <li><code>chore</code> : 화면 및 로직의 변화가 없는 작업(ex: 주석 삭제)</li>
 <li><code>setting</code> : Eslint, dependency, config 파일 등의 수정 사항 </li>
 <li><code>docs</code> : README 파일 수정</li>
