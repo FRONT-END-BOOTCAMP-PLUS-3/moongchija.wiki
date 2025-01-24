@@ -30,6 +30,7 @@
 <li><code>setting</code> : Eslint, dependency, config 파일 등의 수정 사항 </li>
 <li><code>docs</code> : README 파일 수정</li>
 <li><code>file</code> : file 파일 수정</li>
+<li><code>hooks</code> : hooks 생성 및 수정</li>
 </ul>
 <br>
 
