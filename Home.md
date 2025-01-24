@@ -29,6 +29,7 @@
 <li><code>chore</code> : 화면 및 로직의 변화가 없는 작업(ex: 주석 삭제)</li>
 <li><code>setting</code> : Eslint, dependency, config 파일 등의 수정 사항 </li>
 <li><code>docs</code> : README 파일 수정</li>
+<li><code>file</code> : file 파일 수정</li>
 </ul>
 <br>
 
