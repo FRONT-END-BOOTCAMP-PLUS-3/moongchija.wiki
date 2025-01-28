@@ -145,7 +145,7 @@ const Component = ({ children }: Props) => {
 | 5        | 6   | 7   | 8          | 9   | 10  | 11  |
 | 12       | 13  | 14  | 15         | [16](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250116(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [17](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250117(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | 18  |
 | 19       | [20](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250120(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [21](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250121(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [22](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250122(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)         | [23](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250123(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [24](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250124(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | 25  |
-| 26       | [27](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250127(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 28 | 29    | 30 | 31  |     |
+| 26       | [27](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250127(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250128(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 29    | 30 | 31  |     |
 
 #### 📅 프로젝트 2주차 (01월 24일 ~ 01월 31일)
 
