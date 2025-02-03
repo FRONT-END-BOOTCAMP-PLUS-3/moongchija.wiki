@@ -137,7 +137,7 @@ const Component = ({ children }: Props) => {
 # 📆 데일리 스크럼
 MoongChiJa 프로젝트는 2025년 1월 16일 ~ 2025년 2월 13일까지의 기간 동안 진행되었습니다.
 
-#### 📅 프로젝트 1주차 (01월 16일 ~ 01월 23일)
+#### 📅 프로젝트 (01월 16일 ~ 02월 12일)
 
 | 일       | 월  | 화  | 수         | 목  | 금  | 토  |
 |----------|-----|-----|------------|-----|-----|-----|
@@ -147,17 +147,7 @@ const Component = ({ children }: Props) => {
 | 19       | [20](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250120(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [21](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250121(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [22](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250122(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)         | [23](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250123(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [24](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250124(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | 25  |
 | 26       | [27](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250127(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250128(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [29](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250129(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    | [30](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250130(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 31  |     |
 
-#### 📅 프로젝트 2주차 (01월 24일 ~ 01월 31일)
 
-| 일       | 월  | 화  | 수         | 목  | 금  | 토  |
-|----------|-----|-----|------------|-----|-----|-----|
-|          |     |     | 1      | 2   | 3   | 4   |
-| 5        | 6   | 7   | 8          | 9   | 10  | 11  |
-| 12       | 13  | 14  | 15         | 16  | 17  | 18  |
-| 19       | 20  | 21  | 22         | 23  | 24  | 25  |
-| 26       | 27 | 28 | 29    | 30 | 31  |     |
-
-#### 📅 프로젝트 3주차 (02월 01일 ~ 02월 08일)
 | 일  | 월  | 화  | 수  | 목  | 금  | 토        |
 |-----|-----|-----|-----|-----|-----|-----------|
 |          |      |      |      |      |      | 1    |
@@ -166,14 +156,6 @@ const Component = ({ children }: Props) => {
 | 16       | 17   | 18   | 19   | 20   | 21   | 22        |
 | 23       | 24   | 25   | 26   | 27   | 28   | 29        |
 
-#### 📅 프로젝트 4주차 (02월 09일 ~ 02월 13일)
-| 일  | 월  | 화  | 수  | 목  | 금  | 토        |
-|-----|-----|-----|-----|-----|-----|-----------|
-|          |      |      |      |      |      | 1    |
-| 2        | 3    | 4    | 5    | 6    | 7    | 8         |
-| 9        | 10   | 11   | 12   | 13   | 14   | 15        |
-| 16       | 17   | 18   | 19   | 20   | 21   | 22        |
-| 23       | 24   | 25   | 26   | 27   | 28   | 29        |
 
 
 
