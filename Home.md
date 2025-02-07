@@ -151,7 +151,7 @@ const Component = ({ children }: Props) => {
 | 일  | 월  | 화  | 수  | 목  | 금  | 토        |
 |-----|-----|-----|-----|-----|-----|-----------|
 |          |      |      |      |      |      | 1    |
-| 2        |  [3](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250203(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    |  [4](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250204(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    |  [5](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250205(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    |  [6](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250206(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    | 7    | 8         |
+| 2        |  [3](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250203(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    |  [4](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250204(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    |  [5](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250205(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    |  [6](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250206(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    | [7](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/moongchija/wiki/20250207(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)    | 8         |
 | 9        | 10   | 11   | 12   | 13   | 14   | 15        |
 | 16       | 17   | 18   | 19   | 20   | 21   | 22        |
 | 23       | 24   | 25   | 26   | 27   | 28   | 29        |
